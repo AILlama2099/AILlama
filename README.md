@@ -1,6 +1,73 @@
-# aillama project code
+# 🦙 AILlama ($AILLA)
 
-The AI revolution begins with a Llama — born of AI, raised by the community
+**The AI revolution begins with a Llama — born of AI, raised by the community.**
+
+AILlama ($AILLA) is a decentralized AI-enhanced meme token built on BNB Chain.  
+No founders. No leaders. No centralized control. The community is the founder.
+
+### 🌍 What makes AILlama different?
+
+While most meme projects rely on hype or influencers, AILlama is designed to evolve
+naturally through:
+
+✅ Smart Contract–driven tokenomics  
+✅ Automated supply burns and scheduled vesting  
+✅ Zero developer control after deployment  
+✅ Community-governed decisions
+
+There is no “team wallet” controlling everything.  
+There is no single point of failure.
+
+### 🔥 Tokenomics (Fixed & On-Chain)
+
+| Allocation | Percent | Description |
+|------------|----------|-------------|
+| 🔥 Initial Burn | 30% | Sent to the dead wallet at launch (permanently removed from supply) |
+| 🔥 Scheduled Burns | 10% | Released and burned gradually over 10 years via smart contract |
+| 💧 Liquidity | 10% | Added to liquidity pool (LP) on launch |
+| 🏦 Treasury + Dev | 10% | Held for ecosystem development and future expansion |
+| 🎁 Airdrop | 5% | Used for community incentives and growth |
+| ⏳ Vesting / Locked Supply | 35% | Locked for 2 years, released gradually via scheduler contract |
+
+All burns and vesting logic are on-chain and verifiable by anyone.  
+"Don’t trust — verify."
+
+### 🔐 Security & Transparency
+
+- Contract is verified on BscScan  
+- Ownership transferred to SAFE multi-sig  
+- No hidden mint functions  
+- No trading restrictions after pair setup  
+- LP can be locked for long-term protection
+
+### ⚙️ Tech Stack
+
+- Built using Solidity 0.8.x
+- Uses OpenZeppelin libraries
+- Includes a separate **Scheduler** contract for vesting + burns
+
+### 💡 Vision
+
+To merge AI + meme culture and create the first meme economy powered by community
+intelligence. AILlama is not controlled by a founder — instead, it evolves through its holders.
+
+✨ AI builds the tools.  
+✨ The community builds the movement.
+
+---
+
+### 🔗 Key Links
+
+Website: https://theaillama.com  
+BscScan: *[Contract address here]*  
+Twitter (X): https://twitter.com/AILlamaCoin  
+Telegram: https://t.me/AILlamaPortal
+
+---
+
+### 🧠 Community is the founder.
+
+If you’re here early, you ARE early.
 
 ```sol
 // SPDX-License-Identifier: MIT
@@ -325,5 +392,6 @@ contract AILlama is ERC20, ERC20Burnable, Ownable {
         return (INITIAL_SUPPLY, PCT_INITIAL_BURN, PCT_BURN_POOL, PCT_RELEASE_POOL, PCT_AIRDROP, PCT_TREASURY, PCT_LIQUIDITY);
     }
 }
+
 
 ```
